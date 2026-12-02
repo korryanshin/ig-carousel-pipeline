@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-01T15:17:54.496328+00:00",
+  "generated_at": "2026-12-02T20:58:46.760079+00:00",
   "topics": [
     {
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "link": "https://hugo0.com/micromorts",
+      "title": "Sources: Apple stores face shortages of iPhone Duo screens and other repair parts as cracked units keep coming in; supply of new units for purchase has improved (Mark Gurman/Bloomberg)",
+      "link": "https://www.techmeme.com/261202/p36#a261202p36",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-02T15:50:31-05:00",
+      "score": 5.971
+    },
+    {
+      "title": "How we secure Figma's multiplayer agent platform",
+      "link": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-01T14:13:59+00:00",
-      "score": 5.778
+      "published": "2026-12-02T20:11:39+00:00",
+      "score": 5.836
     },
     {
-      "title": "YouTube rolls out its 2026 Recap globally, with a \"scrapbook\" timeline of users' viewing since 2020 and new stats on podcasts, movie genres, and Shorts topics (Jess Weatherbed/The Verge)",
-      "link": "https://www.techmeme.com/261201/p23#a261201p23",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-01T09:10:02-05:00",
-      "score": 5.764
-    },
-    {
-      "title": "Prepared remarks: Jensen Huang says Nvidia complied with all US export controls and \"Megaspeed did not divert chips to China, to the best of my knowledge\" (Punchbowl News)",
-      "link": "https://www.techmeme.com/261201/p22#a261201p22",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-01T08:58:43-05:00",
-      "score": 5.725
-    },
-    {
-      "title": "Prepared remarks: Jensen Huang says he did not give sensitive information to alleged Chinese spy Alice Huang, as he appears before a closed-door House hearing (Demetri Sevastopulo/Financial Times)",
-      "link": "https://www.techmeme.com/261201/p21#a261201p21",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-01T08:53:26-05:00",
-      "score": 5.707
-    },
-    {
-      "title": "Advent of Code 2026",
-      "link": "https://adventofcode.com/2026",
+      "title": "A counterexample to the invariant subspace problem [pdf]",
+      "link": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-01T13:47:57+00:00",
-      "score": 5.688
+      "published": "2026-12-02T19:42:49+00:00",
+      "score": 5.736
+    },
+    {
+      "title": "Sources: Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity (Bloomberg)",
+      "link": "https://www.techmeme.com/261202/p35#a261202p35",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-02T14:40:01-05:00",
+      "score": 5.727
+    },
+    {
+      "title": "What to Make of the NSA Advisory",
+      "link": "https://words.filippo.io/nsa-advisory/",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-02T19:24:41+00:00",
+      "score": 5.673
     }
   ]
 }
