@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-02T20:58:46.760079+00:00",
+  "generated_at": "2026-12-04T00:37:37.981564+00:00",
   "topics": [
     {
-      "title": "Sources: Apple stores face shortages of iPhone Duo screens and other repair parts as cracked units keep coming in; supply of new units for purchase has improved (Mark Gurman/Bloomberg)",
-      "link": "https://www.techmeme.com/261202/p36#a261202p36",
+      "title": "Personal Finance in Claude",
+      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-04T00:23:05+00:00",
+      "score": 5.949
+    },
+    {
+      "title": "Why people see totally different social media comments",
+      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-04T00:14:54+00:00",
+      "score": 5.921
+    },
+    {
+      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+      "link": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-03T23:44:49+00:00",
+      "score": 5.817
+    },
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-03T23:02:31+00:00",
+      "score": 5.67
+    },
+    {
+      "title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
+      "link": "https://www.techmeme.com/261203/p64#a261203p64",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-02T15:50:31-05:00",
-      "score": 5.971
-    },
-    {
-      "title": "How we secure Figma's multiplayer agent platform",
-      "link": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-02T20:11:39+00:00",
-      "score": 5.836
-    },
-    {
-      "title": "A counterexample to the invariant subspace problem [pdf]",
-      "link": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-02T19:42:49+00:00",
-      "score": 5.736
-    },
-    {
-      "title": "Sources: Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity (Bloomberg)",
-      "link": "https://www.techmeme.com/261202/p35#a261202p35",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-02T14:40:01-05:00",
-      "score": 5.727
-    },
-    {
-      "title": "What to Make of the NSA Advisory",
-      "link": "https://words.filippo.io/nsa-advisory/",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-02T19:24:41+00:00",
-      "score": 5.673
+      "published": "2026-12-03T17:55:01-05:00",
+      "score": 5.644
     }
   ]
 }
