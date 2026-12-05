@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-04T00:37:37.981564+00:00",
+  "generated_at": "2026-12-05T06:58:26.764301+00:00",
   "topics": [
     {
-      "title": "Personal Finance in Claude",
-      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-04T00:23:05+00:00",
-      "score": 5.949
-    },
-    {
-      "title": "Why people see totally different social media comments",
-      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-04T00:14:54+00:00",
-      "score": 5.921
+      "published": "2026-12-05T06:57:02+00:00",
+      "score": 5.995
     },
     {
-      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-      "link": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-03T23:44:49+00:00",
-      "score": 5.817
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-03T23:02:31+00:00",
-      "score": 5.67
-    },
-    {
-      "title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
-      "link": "https://www.techmeme.com/261203/p64#a261203p64",
+      "title": "Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment (Yuki Naganawa/Nikkei Asia)",
+      "link": "https://www.techmeme.com/261205/p4#a261205p4",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-03T17:55:01-05:00",
-      "score": 5.644
+      "published": "2026-12-05T01:50:02-05:00",
+      "score": 5.971
+    },
+    {
+      "title": "Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May (New York Times)",
+      "link": "https://www.techmeme.com/261205/p3#a261205p3",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-05T01:30:01-05:00",
+      "score": 5.901
+    },
+    {
+      "title": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)",
+      "link": "https://www.techmeme.com/261205/p2#a261205p2",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-05T01:20:02-05:00",
+      "score": 5.867
+    },
+    {
+      "title": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)",
+      "link": "https://www.techmeme.com/261205/p1#a261205p1",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-05T01:10:01-05:00",
+      "score": 5.832
     }
   ]
 }
