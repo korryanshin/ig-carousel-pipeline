@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-06T06:48:53.593231+00:00",
+  "generated_at": "2026-12-07T07:19:21.616218+00:00",
   "topics": [
     {
-      "title": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
-      "link": "https://www.techmeme.com/261206/p2#a261206p2",
+      "title": "Battery maker LG Energy Solution halts production at all its plants worldwide after a cyberattack; LG CNS reports suspected intrusions at other LG affiliates (Reuters)",
+      "link": "https://www.techmeme.com/261207/p9#a261207p9",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-06T01:15:00-05:00",
-      "score": 5.882
+      "published": "2026-12-07T02:10:01-05:00",
+      "score": 5.968
     },
     {
-      "title": "Epic says Fortnite's Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)",
-      "link": "https://www.techmeme.com/261206/p1#a261206p1",
+      "title": "Research: as of April, 2.9% of US consumers paid for AI services from OpenAI, Anthropic, Google, or xAI; nearly all chose basic plans costing $30/month or less (Andrew Lisa/Fortune)",
+      "link": "https://www.techmeme.com/261207/p8#a261207p8",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-06T00:50:01-05:00",
-      "score": 5.796
+      "published": "2026-12-07T02:00:01-05:00",
+      "score": 5.933
     },
     {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-06T05:37:18+00:00",
-      "score": 5.751
+      "title": "Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO (Financial Times)",
+      "link": "https://www.techmeme.com/261207/p7#a261207p7",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-07T01:50:09-05:00",
+      "score": 5.899
     },
     {
-      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-      "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-06T05:32:56+00:00",
-      "score": 5.736
+      "title": "Israel-based Mint Security, which monitors and secures AI agents across corporate systems, emerges from stealth with a $27M Series A round led by Accel and Dell (Sophie Shulman/CTech)",
+      "link": "https://www.techmeme.com/261207/p6#a261207p6",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-07T01:25:00-05:00",
+      "score": 5.811
     },
     {
-      "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
-      "link": "https://github.com/csa7mdm/a2a-gateway",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-06T05:17:00+00:00",
-      "score": 5.681
+      "title": "Filing: Japanese HR software provider WHI Holdings postpones what was set to be Japan's biggest IPO of 2026 after a data leak derailed the ~$652M listing plan (Yasutaka Tamura/Bloomberg)",
+      "link": "https://www.techmeme.com/261207/p5#a261207p5",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-07T01:15:00-05:00",
+      "score": 5.777
     }
   ]
 }
