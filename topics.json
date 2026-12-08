@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-07T07:19:21.616218+00:00",
+  "generated_at": "2026-12-08T10:29:51.777358+00:00",
   "topics": [
     {
-      "title": "Battery maker LG Energy Solution halts production at all its plants worldwide after a cyberattack; LG CNS reports suspected intrusions at other LG affiliates (Reuters)",
-      "link": "https://www.techmeme.com/261207/p9#a261207p9",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-07T02:10:01-05:00",
-      "score": 5.968
+      "title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-08T10:17:17+00:00",
+      "score": 5.956
     },
     {
-      "title": "Research: as of April, 2.9% of US consumers paid for AI services from OpenAI, Anthropic, Google, or xAI; nearly all chose basic plans costing $30/month or less (Andrew Lisa/Fortune)",
-      "link": "https://www.techmeme.com/261207/p8#a261207p8",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-07T02:00:01-05:00",
-      "score": 5.933
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-08T09:59:39+00:00",
+      "score": 5.895
     },
     {
-      "title": "Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO (Financial Times)",
-      "link": "https://www.techmeme.com/261207/p7#a261207p7",
+      "title": "A look at Utopai Studios, which raised $60M at a $1B valuation in October and combines its Utopai X AI video generation model with human creatives to make films (Variety)",
+      "link": "https://www.techmeme.com/261208/p10#a261208p10",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-07T01:50:09-05:00",
-      "score": 5.899
+      "published": "2026-12-08T04:40:01-05:00",
+      "score": 5.827
     },
     {
-      "title": "Israel-based Mint Security, which monitors and secures AI agents across corporate systems, emerges from stealth with a $27M Series A round led by Accel and Dell (Sophie Shulman/CTech)",
-      "link": "https://www.techmeme.com/261207/p6#a261207p6",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-07T01:25:00-05:00",
-      "score": 5.811
+      "title": "Ten years ago I asked HN for help",
+      "link": "https://news.ycombinator.com/item?id=50805617",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-08T08:17:34+00:00",
+      "score": 5.541
     },
     {
-      "title": "Filing: Japanese HR software provider WHI Holdings postpones what was set to be Japan's biggest IPO of 2026 after a data leak derailed the ~$652M listing plan (Yasutaka Tamura/Bloomberg)",
-      "link": "https://www.techmeme.com/261207/p5#a261207p5",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-07T01:15:00-05:00",
-      "score": 5.777
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "link": "https://carol-lyh.github.io/Jeveration/",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-08T07:54:20+00:00",
+      "score": 5.46
     }
   ]
 }
