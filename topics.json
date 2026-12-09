@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-08T10:29:51.777358+00:00",
+  "generated_at": "2026-12-09T10:38:50.626879+00:00",
   "topics": [
     {
-      "title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-08T10:17:17+00:00",
-      "score": 5.956
-    },
-    {
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-08T09:59:39+00:00",
-      "score": 5.895
-    },
-    {
-      "title": "A look at Utopai Studios, which raised $60M at a $1B valuation in October and combines its Utopai X AI video generation model with human creatives to make films (Variety)",
-      "link": "https://www.techmeme.com/261208/p10#a261208p10",
+      "title": "London-based Nscale terminates its $1.65B all-stock acquisition of Anyscale to manage a cash crunch; sources say backstop discussions with Nvidia have stalled (Bloomberg)",
+      "link": "https://www.techmeme.com/261209/p15#a261209p15",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-08T04:40:01-05:00",
-      "score": 5.827
+      "published": "2026-12-09T05:35:01-05:00",
+      "score": 5.987
     },
     {
-      "title": "Ten years ago I asked HN for help",
-      "link": "https://news.ycombinator.com/item?id=50805617",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-08T08:17:34+00:00",
-      "score": 5.541
+      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-09T09:55:25+00:00",
+      "score": 5.849
     },
     {
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "link": "https://carol-lyh.github.io/Jeveration/",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-09T09:49:37+00:00",
+      "score": 5.829
+    },
+    {
+      "title": "Sources: Malaysia is preparing to establish two separate sovereign AI systems, one involving US tech and the other using Chinese tech, following a US request (Faris Mokhtar/Bloomberg)",
+      "link": "https://www.techmeme.com/261209/p14#a261209p14",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-09T04:15:03-05:00",
+      "score": 5.709
+    },
+    {
+      "title": "We Are All Playable Characters",
+      "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-08T07:54:20+00:00",
-      "score": 5.46
+      "published": "2026-12-09T08:25:08+00:00",
+      "score": 5.536
     }
   ]
 }
