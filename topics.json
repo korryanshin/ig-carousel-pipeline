@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-09T10:38:50.626879+00:00",
+  "generated_at": "2026-12-10T13:55:02.915772+00:00",
   "topics": [
     {
-      "title": "London-based Nscale terminates its $1.65B all-stock acquisition of Anyscale to manage a cash crunch; sources say backstop discussions with Nvidia have stalled (Bloomberg)",
-      "link": "https://www.techmeme.com/261209/p15#a261209p15",
+      "title": "Sources: Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs (Kari Soo Lindberg/Bloomberg)",
+      "link": "https://www.techmeme.com/261210/p23#a261210p23",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-09T05:35:01-05:00",
-      "score": 5.987
+      "published": "2026-12-10T08:35:04-05:00",
+      "score": 5.931
     },
     {
-      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
-      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
       "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-09T09:55:25+00:00",
-      "score": 5.849
+      "published": "2026-12-10T13:26:22+00:00",
+      "score": 5.9
     },
     {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-09T09:49:37+00:00",
-      "score": 5.829
-    },
-    {
-      "title": "Sources: Malaysia is preparing to establish two separate sovereign AI systems, one involving US tech and the other using Chinese tech, following a US request (Faris Mokhtar/Bloomberg)",
-      "link": "https://www.techmeme.com/261209/p14#a261209p14",
+      "title": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"reluctant businessman\" (Billy Perrigo/Time)",
+      "link": "https://www.techmeme.com/261210/p22#a261210p22",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-09T04:15:03-05:00",
-      "score": 5.709
+      "published": "2026-12-10T08:25:01-05:00",
+      "score": 5.896
     },
     {
-      "title": "We Are All Playable Characters",
-      "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-09T08:25:08+00:00",
-      "score": 5.536
+      "title": "German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a \"nine-figure sum\" to form new division Black Forest Labs Robotics (Joel Khalili/Wired)",
+      "link": "https://www.techmeme.com/261210/p21#a261210p21",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-10T08:20:01-05:00",
+      "score": 5.878
+    },
+    {
+      "title": "Conduct, founded by ex-Palantir execs to use AI to map and analyze legacy enterprise software architectures, raised $100M led by Iconiq at a $1.35B valuation (Jagmeet Singh/TechCrunch)",
+      "link": "https://www.techmeme.com/261210/p20#a261210p20",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-10T08:10:01-05:00",
+      "score": 5.844
     }
   ]
 }
