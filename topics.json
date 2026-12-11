@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-10T13:55:02.915772+00:00",
+  "generated_at": "2026-12-11T14:27:27.989885+00:00",
   "topics": [
     {
-      "title": "Sources: Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs (Kari Soo Lindberg/Bloomberg)",
-      "link": "https://www.techmeme.com/261210/p23#a261210p23",
+      "title": "The FDIC approves a final rule implementing the GENIUS Act, creating a pathway for agency-supervised banks to issue payment stablecoins through subsidiaries (Danny Park/The Block)",
+      "link": "https://www.techmeme.com/261211/p10#a261211p10",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-10T08:35:04-05:00",
-      "score": 5.931
+      "published": "2026-12-11T08:55:01-05:00",
+      "score": 5.887
     },
     {
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
       "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-10T13:26:22+00:00",
-      "score": 5.9
+      "published": "2026-12-11T13:53:36+00:00",
+      "score": 5.882
     },
     {
-      "title": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"reluctant businessman\" (Billy Perrigo/Time)",
-      "link": "https://www.techmeme.com/261210/p22#a261210p22",
+      "title": "A survey of 5,000 Europeans in six countries shows 52% support Tesla's self-driving software and 33% oppose, as the EU prepares to vote to approve its rollout (Reuters)",
+      "link": "https://www.techmeme.com/261211/p9#a261211p9",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-10T08:25:01-05:00",
-      "score": 5.896
+      "published": "2026-12-11T07:55:08-05:00",
+      "score": 5.679
     },
     {
-      "title": "German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a \"nine-figure sum\" to form new division Black Forest Labs Robotics (Joel Khalili/Wired)",
-      "link": "https://www.techmeme.com/261210/p21#a261210p21",
+      "title": "Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot at a $1.6B valuation (Micah Barkley/Bloomberg)",
+      "link": "https://www.techmeme.com/261211/p8#a261211p8",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-10T08:20:01-05:00",
-      "score": 5.878
+      "published": "2026-12-11T07:50:29-05:00",
+      "score": 5.663
     },
     {
-      "title": "Conduct, founded by ex-Palantir execs to use AI to map and analyze legacy enterprise software architectures, raised $100M led by Iconiq at a $1.35B valuation (Jagmeet Singh/TechCrunch)",
-      "link": "https://www.techmeme.com/261210/p20#a261210p20",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-10T08:10:01-05:00",
-      "score": 5.844
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-11T12:45:01+00:00",
+      "score": 5.644
     }
   ]
 }
