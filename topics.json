@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-12T14:18:34.444505+00:00",
+  "generated_at": "2026-12-13T12:43:03.170337+00:00",
   "topics": [
     {
-      "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
-      "link": "https://www.techmeme.com/261212/p11#a261212p11",
+      "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
+      "link": "https://www.techmeme.com/261213/p12#a261213p12",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-12T07:50:01-05:00",
-      "score": 5.693
+      "published": "2026-12-13T06:35:00-05:00",
+      "score": 5.764
     },
     {
-      "title": "Which UK city leaves you with the most money after rent?",
-      "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-12T12:44:34+00:00",
-      "score": 5.674
+      "published": "2026-12-13T11:30:43+00:00",
+      "score": 5.749
     },
     {
-      "title": "What the Old Internet Was and Why It Was Better",
-      "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "title": "Disappearing White Christmas",
+      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-12T11:29:24+00:00",
-      "score": 5.413
+      "published": "2026-12-13T10:33:27+00:00",
+      "score": 5.55
     },
     {
-      "title": "Majority of proposed data centres in Texas do not have customers",
-      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
+      "link": "https://www.techmeme.com/261213/p11#a261213p11",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-13T04:35:05-05:00",
+      "score": 5.347
+    },
+    {
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-12T11:27:47+00:00",
-      "score": 5.407
-    },
-    {
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-12T11:14:55+00:00",
-      "score": 5.362
+      "published": "2026-12-13T08:54:24+00:00",
+      "score": 5.206
     }
   ]
 }
