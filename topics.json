@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-13T12:43:03.170337+00:00",
+  "generated_at": "2026-12-14T13:23:09.040377+00:00",
   "topics": [
     {
-      "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
-      "link": "https://www.techmeme.com/261213/p12#a261213p12",
+      "title": "Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter)",
+      "link": "https://www.techmeme.com/261214/p21#a261214p21",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-13T06:35:00-05:00",
-      "score": 5.764
+      "published": "2026-12-14T07:55:01-05:00",
+      "score": 5.902
     },
     {
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-13T11:30:43+00:00",
-      "score": 5.749
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-14T12:53:07+00:00",
+      "score": 5.896
     },
     {
-      "title": "Disappearing White Christmas",
-      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-13T10:33:27+00:00",
-      "score": 5.55
-    },
-    {
-      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
-      "link": "https://www.techmeme.com/261213/p11#a261213p11",
+      "title": "Trade unions like Iron Workers International caution 2028 Democratic presidential candidates that data center moratoriums may alienate construction workers (Alex Thompson/Axios)",
+      "link": "https://www.techmeme.com/261214/p20#a261214p20",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-13T04:35:05-05:00",
-      "score": 5.347
+      "published": "2026-12-14T07:45:02-05:00",
+      "score": 5.868
     },
     {
-      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-13T08:54:24+00:00",
-      "score": 5.206
+      "published": "2026-12-14T12:40:17+00:00",
+      "score": 5.851
+    },
+    {
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-14T12:20:10+00:00",
+      "score": 5.781
     }
   ]
 }
