@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-14T13:23:09.040377+00:00",
+  "generated_at": "2026-12-15T19:06:07.642401+00:00",
   "topics": [
     {
-      "title": "Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter)",
-      "link": "https://www.techmeme.com/261214/p21#a261214p21",
+      "title": "Aurascape, which offers enterprise security tools to mitigate AI agent risks, raised a $55M Series B, taking its total funding to $100M+ in under two years (Morgan Chittum/Fortune)",
+      "link": "https://www.techmeme.com/261215/p37#a261215p37",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-14T07:55:01-05:00",
-      "score": 5.902
+      "published": "2026-12-15T13:55:00-05:00",
+      "score": 5.961
     },
     {
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "title": "Google launches Lyria 4, a music generation model that plans a timestamped song outline before rendering audio and lets users edit one section or instrument (Google)",
+      "link": "https://www.techmeme.com/261215/p36#a261215p36",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-15T13:20:05-05:00",
+      "score": 5.84
+    },
+    {
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-14T12:53:07+00:00",
-      "score": 5.896
+      "published": "2026-12-15T18:02:43+00:00",
+      "score": 5.78
     },
     {
-      "title": "Trade unions like Iron Workers International caution 2028 Democratic presidential candidates that data center moratoriums may alienate construction workers (Alex Thompson/Axios)",
-      "link": "https://www.techmeme.com/261214/p20#a261214p20",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "link": "https://news.ycombinator.com/item?id=50908326",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-15T18:02:09+00:00",
+      "score": 5.778
+    },
+    {
+      "title": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine (New York Times)",
+      "link": "https://www.techmeme.com/261215/p35#a261215p35",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-14T07:45:02-05:00",
-      "score": 5.868
-    },
-    {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-14T12:40:17+00:00",
-      "score": 5.851
-    },
-    {
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-14T12:20:10+00:00",
-      "score": 5.781
+      "published": "2026-12-15T12:50:04-05:00",
+      "score": 5.736
     }
   ]
 }
