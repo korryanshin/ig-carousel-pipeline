@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-17T05:19:37.826212+00:00",
+  "generated_at": "2026-12-18T04:45:42.133154+00:00",
   "topics": [
     {
-      "title": "Docs: Google executives said it was too much of a \"boy scout\" in its strategy promoting Gemini to kids, telling workers to \"stop playing nice\" and go \"hardcore\" (Julia Love/Bloomberg)",
-      "link": "https://www.techmeme.com/261216/p79#a261216p79",
+      "title": "Over a dozen Australian retailers, including outdoor outfitter Kathmandu, disclosed data leaks they claim stem from a hack of review management platform Yotpo (Angus Whitley/Bloomberg)",
+      "link": "https://www.techmeme.com/261217/p69#a261217p69",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-16T23:40:03-05:00",
-      "score": 5.863
+      "published": "2026-12-17T23:35:02-05:00",
+      "score": 5.963
     },
     {
-      "title": "X announces that X Money is now available to all US users, after launching it in July to US Premium and Premium+ subscribers (Zac Hall/9to5Mac)",
-      "link": "https://www.techmeme.com/261216/p78#a261216p78",
+      "title": "A look at Africa's growing \"gold farming\" industry, where Chinese gamers pay young Africans to play video games for them, outsourcing tasks like collecting loot (BBC)",
+      "link": "https://www.techmeme.com/261217/p68#a261217p68",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-16T23:20:01-05:00",
-      "score": 5.793
+      "published": "2026-12-17T22:50:01-05:00",
+      "score": 5.807
     },
     {
-      "title": "Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline (Sarah Perez/TechCrunch)",
-      "link": "https://www.techmeme.com/261216/p77#a261216p77",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-16T23:15:01-05:00",
-      "score": 5.776
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-18T03:17:44+00:00",
+      "score": 5.695
     },
     {
-      "title": "Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership (Richard Nieva/Forbes)",
-      "link": "https://www.techmeme.com/261216/p76#a261216p76",
+      "title": "Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March (Kyle Baird/The Block)",
+      "link": "https://www.techmeme.com/261217/p67#a261217p67",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-16T23:00:13-05:00",
-      "score": 5.724
+      "published": "2026-12-17T22:01:32-05:00",
+      "score": 5.638
     },
     {
-      "title": "The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite their accuracy (Gilad Edelman/The Atlantic)",
-      "link": "https://www.techmeme.com/261216/p75#a261216p75",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-16T22:40:01-05:00",
-      "score": 5.654
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "link": "https://arxiv.org/abs/2612.26424",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-18T02:53:49+00:00",
+      "score": 5.612
     }
   ]
 }
