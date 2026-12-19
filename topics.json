@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-18T04:45:42.133154+00:00",
+  "generated_at": "2026-12-19T04:37:51.142483+00:00",
   "topics": [
     {
-      "title": "Over a dozen Australian retailers, including outdoor outfitter Kathmandu, disclosed data leaks they claim stem from a hack of review management platform Yotpo (Angus Whitley/Bloomberg)",
-      "link": "https://www.techmeme.com/261217/p69#a261217p69",
+      "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+      "link": "https://www.techmeme.com/261218/p48#a261218p48",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-17T23:35:02-05:00",
-      "score": 5.963
+      "published": "2026-12-18T23:05:06-05:00",
+      "score": 5.886
     },
     {
-      "title": "A look at Africa's growing \"gold farming\" industry, where Chinese gamers pay young Africans to play video games for them, outsourcing tasks like collecting loot (BBC)",
-      "link": "https://www.techmeme.com/261217/p68#a261217p68",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-17T22:50:01-05:00",
-      "score": 5.807
-    },
-    {
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "published": "2026-12-18T03:17:44+00:00",
-      "score": 5.695
-    },
-    {
-      "title": "Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March (Kyle Baird/The Block)",
-      "link": "https://www.techmeme.com/261217/p67#a261217p67",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-17T22:01:32-05:00",
-      "score": 5.638
-    },
-    {
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "link": "https://arxiv.org/abs/2612.26424",
+      "title": "Ask HN: How can one help improve open models?",
+      "link": "https://news.ycombinator.com/item?id=50960937",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-18T02:53:49+00:00",
-      "score": 5.612
+      "published": "2026-12-19T03:07:18+00:00",
+      "score": 5.686
+    },
+    {
+      "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
+      "link": "https://www.techmeme.com/261218/p47#a261218p47",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-18T22:05:01-05:00",
+      "score": 5.678
+    },
+    {
+      "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
+      "link": "https://www.techmeme.com/261218/p46#a261218p46",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-18T21:41:56-05:00",
+      "score": 5.598
+    },
+    {
+      "title": "A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro's ouster, but clears him of commodities fraud (Kate Knibbs/Wired)",
+      "link": "https://www.techmeme.com/261218/p45#a261218p45",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-18T21:15:01-05:00",
+      "score": 5.504
     }
   ]
 }
