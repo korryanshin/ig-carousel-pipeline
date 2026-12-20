@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-19T04:37:51.142483+00:00",
+  "generated_at": "2026-12-20T04:26:20.493989+00:00",
   "topics": [
     {
-      "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
-      "link": "https://www.techmeme.com/261218/p48#a261218p48",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-18T23:05:06-05:00",
-      "score": 5.886
-    },
-    {
-      "title": "Ask HN: How can one help improve open models?",
-      "link": "https://news.ycombinator.com/item?id=50960937",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-19T03:07:18+00:00",
-      "score": 5.686
+      "published": "2026-12-20T03:36:13+00:00",
+      "score": 5.826
     },
     {
-      "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
-      "link": "https://www.techmeme.com/261218/p47#a261218p47",
+      "title": "At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters)",
+      "link": "https://www.techmeme.com/261219/p17#a261219p17",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-18T22:05:01-05:00",
-      "score": 5.678
+      "published": "2026-12-19T22:20:00-05:00",
+      "score": 5.77
     },
     {
-      "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
-      "link": "https://www.techmeme.com/261218/p46#a261218p46",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-18T21:41:56-05:00",
-      "score": 5.598
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-20T02:44:21+00:00",
+      "score": 5.646
     },
     {
-      "title": "A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro's ouster, but clears him of commodities fraud (Kate Knibbs/Wired)",
-      "link": "https://www.techmeme.com/261218/p45#a261218p45",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-18T21:15:01-05:00",
-      "score": 5.504
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-20T02:43:03+00:00",
+      "score": 5.641
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "link": "https://www.daniellitt.com/research-preview/",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-20T02:16:33+00:00",
+      "score": 5.549
     }
   ]
 }
