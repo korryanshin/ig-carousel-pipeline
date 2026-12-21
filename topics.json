@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-20T04:26:20.493989+00:00",
+  "generated_at": "2026-12-21T04:52:42.452756+00:00",
   "topics": [
     {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-20T03:36:13+00:00",
-      "score": 5.826
-    },
-    {
-      "title": "At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters)",
-      "link": "https://www.techmeme.com/261219/p17#a261219p17",
+      "title": "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
+      "link": "https://www.techmeme.com/261220/p30#a261220p30",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-19T22:20:00-05:00",
-      "score": 5.77
+      "published": "2026-12-20T23:40:01-05:00",
+      "score": 5.956
     },
     {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-20T02:44:21+00:00",
-      "score": 5.646
+      "title": "Singapore says it has found a legal basis for further action against Megaspeed and will appoint an inspector with broad powers to probe it and related companies (Fabian Koh/Channel NewsAsia)",
+      "link": "https://www.techmeme.com/261220/p29#a261220p29",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-20T23:15:48-05:00",
+      "score": 5.872
     },
     {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "link": "https://github.com/gianklug/esp-dect",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-20T02:43:03+00:00",
-      "score": 5.641
+      "title": "Sources: Tencent-backed Chinese digital healthcare platform WeDoctor is considering reviving its Hong Kong IPO plans for H2 2027, potentially raising up to $1B (Zoe SL Chan/South China Morning Post)",
+      "link": "https://www.techmeme.com/261220/p28#a261220p28",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-20T22:55:01-05:00",
+      "score": 5.8
     },
     {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "link": "https://www.daniellitt.com/research-preview/",
+      "title": "AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B (Katie Fehrenbacher/Axios)",
+      "link": "https://www.techmeme.com/261220/p27#a261220p27",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-20T22:40:01-05:00",
+      "score": 5.748
+    },
+    {
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-20T02:16:33+00:00",
-      "score": 5.549
+      "published": "2026-12-21T03:14:44+00:00",
+      "score": 5.66
     }
   ]
 }
