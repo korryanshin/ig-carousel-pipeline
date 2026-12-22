@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-21T04:52:42.452756+00:00",
+  "generated_at": "2026-12-22T06:08:37.982562+00:00",
   "topics": [
     {
-      "title": "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
-      "link": "https://www.techmeme.com/261220/p30#a261220p30",
+      "title": "Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks (Carl Franzen/VentureBeat)",
+      "link": "https://www.techmeme.com/261222/p2#a261222p2",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-20T23:40:01-05:00",
-      "score": 5.956
+      "published": "2026-12-22T00:55:01-05:00",
+      "score": 5.953
     },
     {
-      "title": "Singapore says it has found a legal basis for further action against Megaspeed and will appoint an inspector with broad powers to probe it and related companies (Fabian Koh/Channel NewsAsia)",
-      "link": "https://www.techmeme.com/261220/p29#a261220p29",
+      "title": "Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work (Financial Times)",
+      "link": "https://www.techmeme.com/261222/p1#a261222p1",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-20T23:15:48-05:00",
-      "score": 5.872
+      "published": "2026-12-22T00:45:00-05:00",
+      "score": 5.918
     },
     {
-      "title": "Sources: Tencent-backed Chinese digital healthcare platform WeDoctor is considering reviving its Hong Kong IPO plans for H2 2027, potentially raising up to $1B (Zoe SL Chan/South China Morning Post)",
-      "link": "https://www.techmeme.com/261220/p28#a261220p28",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-20T22:55:01-05:00",
-      "score": 5.8
-    },
-    {
-      "title": "AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B (Katie Fehrenbacher/Axios)",
-      "link": "https://www.techmeme.com/261220/p27#a261220p27",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-20T22:40:01-05:00",
-      "score": 5.748
-    },
-    {
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "link": "https://jason.today/radiance-sweeping-post",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-21T03:14:44+00:00",
-      "score": 5.66
+      "published": "2026-12-22T04:53:09+00:00",
+      "score": 5.738
+    },
+    {
+      "title": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)",
+      "link": "https://www.techmeme.com/261221/p51#a261221p51",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-21T23:00:14-05:00",
+      "score": 5.554
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-22T03:39:25+00:00",
+      "score": 5.482
     }
   ]
 }
