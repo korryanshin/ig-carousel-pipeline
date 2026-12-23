@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-22T06:08:37.982562+00:00",
+  "generated_at": "2026-12-23T05:30:46.152049+00:00",
   "topics": [
     {
-      "title": "Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks (Carl Franzen/VentureBeat)",
-      "link": "https://www.techmeme.com/261222/p2#a261222p2",
+      "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)",
+      "link": "https://www.techmeme.com/261223/p1#a261223p1",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-22T00:55:01-05:00",
-      "score": 5.953
+      "published": "2026-12-23T00:10:01-05:00",
+      "score": 5.928
     },
     {
-      "title": "Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work (Financial Times)",
-      "link": "https://www.techmeme.com/261222/p1#a261222p1",
+      "title": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (Carly Page/The Register)",
+      "link": "https://www.techmeme.com/261222/p55#a261222p55",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-22T00:45:00-05:00",
-      "score": 5.918
+      "published": "2026-12-22T23:50:01-05:00",
+      "score": 5.858
     },
     {
-      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "link": "https://jason.today/radiance-sweeping-post",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-22T04:53:09+00:00",
-      "score": 5.738
+      "published": "2026-12-23T04:46:16+00:00",
+      "score": 5.845
     },
     {
-      "title": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)",
-      "link": "https://www.techmeme.com/261221/p51#a261221p51",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-21T23:00:14-05:00",
-      "score": 5.554
-    },
-    {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "link": "https://github.com/day50-dev/unrefuse",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-22T03:39:25+00:00",
-      "score": 5.482
+      "published": "2026-12-23T04:44:21+00:00",
+      "score": 5.839
+    },
+    {
+      "title": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)",
+      "link": "https://www.techmeme.com/261222/p54#a261222p54",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-22T23:30:25-05:00",
+      "score": 5.79
     }
   ]
 }
