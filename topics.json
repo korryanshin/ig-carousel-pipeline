@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-23T05:30:46.152049+00:00",
+  "generated_at": "2026-12-24T05:34:53.812995+00:00",
   "topics": [
     {
-      "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)",
-      "link": "https://www.techmeme.com/261223/p1#a261223p1",
+      "title": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)",
+      "link": "https://www.techmeme.com/261224/p2#a261224p2",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-23T00:10:01-05:00",
-      "score": 5.928
+      "published": "2026-12-24T00:30:00-05:00",
+      "score": 5.983
     },
     {
-      "title": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (Carly Page/The Register)",
-      "link": "https://www.techmeme.com/261222/p55#a261222p55",
+      "title": "Amazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019 (Todd Bishop/GeekWire)",
+      "link": "https://www.techmeme.com/261224/p1#a261224p1",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-22T23:50:01-05:00",
-      "score": 5.858
+      "published": "2026-12-24T00:10:02-05:00",
+      "score": 5.914
     },
     {
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "title": "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success (Kalyeena Makortoff/The Guardian)",
+      "link": "https://www.techmeme.com/261223/p40#a261223p40",
+      "source": "https://www.techmeme.com/feed.xml",
+      "published": "2026-12-23T22:50:01-05:00",
+      "score": 5.636
+    },
+    {
+      "title": "A sonnet for another machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-23T04:46:16+00:00",
-      "score": 5.845
+      "published": "2026-12-24T02:13:48+00:00",
+      "score": 5.302
     },
     {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-23T04:44:21+00:00",
-      "score": 5.839
-    },
-    {
-      "title": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)",
-      "link": "https://www.techmeme.com/261222/p54#a261222p54",
+      "title": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)",
+      "link": "https://www.techmeme.com/261223/p39#a261223p39",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-22T23:30:25-05:00",
-      "score": 5.79
+      "published": "2026-12-23T21:10:01-05:00",
+      "score": 5.289
     }
   ]
 }
