@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-24T05:34:53.812995+00:00",
+  "generated_at": "2026-12-25T05:21:59.732647+00:00",
   "topics": [
     {
-      "title": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)",
-      "link": "https://www.techmeme.com/261224/p2#a261224p2",
+      "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+      "link": "https://www.techmeme.com/261225/p1#a261225p1",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-24T00:30:00-05:00",
-      "score": 5.983
+      "published": "2026-12-25T00:00:15-05:00",
+      "score": 5.924
     },
     {
-      "title": "Amazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019 (Todd Bishop/GeekWire)",
-      "link": "https://www.techmeme.com/261224/p1#a261224p1",
+      "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
+      "link": "https://www.techmeme.com/261224/p27#a261224p27",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-24T00:10:02-05:00",
-      "score": 5.914
+      "published": "2026-12-24T22:50:00-05:00",
+      "score": 5.681
     },
     {
-      "title": "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success (Kalyeena Makortoff/The Guardian)",
-      "link": "https://www.techmeme.com/261223/p40#a261223p40",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-23T22:50:01-05:00",
-      "score": 5.636
-    },
-    {
-      "title": "A sonnet for another machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "link": "https://github.com/Ionavel/WPSplinter-askey",
       "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-24T02:13:48+00:00",
-      "score": 5.302
+      "published": "2026-12-25T03:09:24+00:00",
+      "score": 5.54
     },
     {
-      "title": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)",
-      "link": "https://www.techmeme.com/261223/p39#a261223p39",
-      "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-23T21:10:01-05:00",
-      "score": 5.289
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-25T02:58:54+00:00",
+      "score": 5.503
+    },
+    {
+      "title": "Zerotier Data Security Incident",
+      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-25T02:49:27+00:00",
+      "score": 5.47
     }
   ]
 }
