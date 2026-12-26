@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-25T05:21:59.732647+00:00",
+  "generated_at": "2026-12-26T05:18:26.851233+00:00",
   "topics": [
     {
-      "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
-      "link": "https://www.techmeme.com/261225/p1#a261225p1",
+      "title": "Goodbye, Indie Hacking",
+      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-26T04:40:48+00:00",
+      "score": 5.869
+    },
+    {
+      "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "link": "https://www.techmeme.com/261225/p16#a261225p16",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-25T00:00:15-05:00",
-      "score": 5.924
+      "published": "2026-12-25T21:50:01-05:00",
+      "score": 5.485
     },
     {
-      "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
-      "link": "https://www.techmeme.com/261224/p27#a261224p27",
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "link": "https://mindstalk.net/vinge/vinge-sing.html",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-26T02:23:44+00:00",
+      "score": 5.393
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "source": "https://hnrss.org/frontpage",
+      "published": "2026-12-26T01:53:14+00:00",
+      "score": 5.287
+    },
+    {
+      "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)",
+      "link": "https://www.techmeme.com/261225/p15#a261225p15",
       "source": "https://www.techmeme.com/feed.xml",
-      "published": "2026-12-24T22:50:00-05:00",
-      "score": 5.681
-    },
-    {
-      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-      "link": "https://github.com/Ionavel/WPSplinter-askey",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-25T03:09:24+00:00",
-      "score": 5.54
-    },
-    {
-      "title": "What's New in Ruby 4.1",
-      "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-25T02:58:54+00:00",
-      "score": 5.503
-    },
-    {
-      "title": "Zerotier Data Security Incident",
-      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "source": "https://hnrss.org/frontpage",
-      "published": "2026-12-25T02:49:27+00:00",
-      "score": 5.47
+      "published": "2026-12-25T20:15:02-05:00",
+      "score": 5.155
     }
   ]
 }
